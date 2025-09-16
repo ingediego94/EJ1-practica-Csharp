@@ -1,0 +1,14 @@
+C:\Users\57350\Desktop\pruebaEJC\bin\Debug\net8.0\pruebaEJC.exe
+C:\Users\57350\Desktop\pruebaEJC\bin\Debug\net8.0\pruebaEJC.deps.json
+C:\Users\57350\Desktop\pruebaEJC\bin\Debug\net8.0\pruebaEJC.runtimeconfig.json
+C:\Users\57350\Desktop\pruebaEJC\bin\Debug\net8.0\pruebaEJC.dll
+C:\Users\57350\Desktop\pruebaEJC\bin\Debug\net8.0\pruebaEJC.pdb
+C:\Users\57350\Desktop\pruebaEJC\obj\Debug\net8.0\pruebaEJC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\57350\Desktop\pruebaEJC\obj\Debug\net8.0\pruebaEJC.AssemblyInfoInputs.cache
+C:\Users\57350\Desktop\pruebaEJC\obj\Debug\net8.0\pruebaEJC.AssemblyInfo.cs
+C:\Users\57350\Desktop\pruebaEJC\obj\Debug\net8.0\pruebaEJC.csproj.CoreCompileInputs.cache
+C:\Users\57350\Desktop\pruebaEJC\obj\Debug\net8.0\pruebaEJC.dll
+C:\Users\57350\Desktop\pruebaEJC\obj\Debug\net8.0\refint\pruebaEJC.dll
+C:\Users\57350\Desktop\pruebaEJC\obj\Debug\net8.0\pruebaEJC.pdb
+C:\Users\57350\Desktop\pruebaEJC\obj\Debug\net8.0\pruebaEJC.genruntimeconfig.cache
+C:\Users\57350\Desktop\pruebaEJC\obj\Debug\net8.0\ref\pruebaEJC.dll
